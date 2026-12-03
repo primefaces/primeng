@@ -1,5 +1,8 @@
 # Changelog
 
+> [!NOTE]
+> Starting with PrimeNG 22, the changelog is available at [primeng.dev/changelog](https://primeng.dev/changelog/). This file covers PrimeNG 21.x and earlier only.
+
 Long Term Support releases: [CHANGELOG-LTS](./changelog-lts/CHANGELOG-LTS.md)
 
 ## [21.1.9](https://github.com/primefaces/primeng/tree/21.1.9) (2026-06-04)

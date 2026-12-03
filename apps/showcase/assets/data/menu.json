@@ -11,10 +11,6 @@
                 {
                     "name": "Configuration",
                     "routerLink": "/configuration"
-                },
-                {
-                    "name": "Playground",
-                    "routerLink": "/playground"
                 }
             ]
         },
@@ -40,7 +36,6 @@
         {
             "name": "AI Tools",
             "icon": "pi pi-sparkles",
-            "badge": "NEW",
             "children": [
                 {
                     "name": "LLMs.txt",
@@ -423,8 +418,7 @@
                         },
                         {
                             "name": "Bind",
-                            "routerLink": "/bind",
-                            "badge": "NEW"
+                            "routerLink": "/bind"
                         },
                         {
                             "name": "BlockUI",
@@ -436,8 +430,7 @@
                         },
                         {
                             "name": "ClassNames",
-                            "routerLink": "/classnames",
-                            "badge": "NEW"
+                            "routerLink": "/classnames"
                         },
                         {
                             "name": "FocusTrap",
@@ -503,8 +496,7 @@
         {
             "name": "Pass Through",
             "icon": "pi pi-directions",
-            "routerLink": "/passthrough",
-            "badge": "NEW"
+            "routerLink": "/passthrough"
         },
         {
             "name": "Guides",
@@ -514,10 +506,9 @@
                     "name": "Accessibility",
                     "routerLink": "/guides/accessibility"
                 },
-                       {
+                {
                     "name": "Animations",
-                    "routerLink": "/guides/animations",
-                    "badge": "NEW"
+                    "routerLink": "/guides/animations"
                 },
                 {
                     "name": "PrimeFlex",
@@ -553,9 +544,9 @@
             "children": [
                 {
                     "name": "Overview",
-                    "routerLink": "/uikit"
+                    "href": "https://primeui.store/uikit"
                 },
-               {
+                {
                     "name": "Guide v4",
                     "routerLink": "/uikit/guide/v4"
                 },
@@ -571,7 +562,7 @@
             "children": [
                 {
                     "name": "Overview",
-                    "routerLink": "/designer"
+                    "href": "https://primeui.store/designer"
                 },
                 {
                     "name": "Guide",
@@ -596,8 +587,7 @@
         {
             "name": "PrimeBlocks",
             "icon": "pi pi-server",
-            "href": "https://primeblocks.org",
-            "badge": "NEW"
+            "href": "https://primeblocks.dev"
         },
         {
             "name": "Migration",
@@ -628,14 +618,6 @@
                 {
                     "name": "Forum",
                     "href": "https://github.com/orgs/primefaces/discussions"
-                },
-                {
-                    "name": "Long Term Support",
-                    "routerLink": "/lts"
-                },
-                {
-                    "name": "PRO Support",
-                    "routerLink": "/support"
                 }
             ]
         },
@@ -645,11 +627,7 @@
             "children": [
                 {
                     "name": "About Us",
-                    "routerLink": "/team"
-                },
-                {
-                    "name": "Roadmap",
-                    "routerLink": "/roadmap"
+                    "href": "https://primeui.dev/company"
                 },
                 {
                     "name": "Source Code",
@@ -660,25 +638,12 @@
                     "href": "https://github.com/primefaces/primeng/blob/master/CHANGELOG.md"
                 },
                 {
-                    "name": "Contribution",
-                    "routerLink": "/contribution",
-                    "icon": "pi pi-users"
-                },
-                {
                     "name": "Store",
                     "href": "https://primeui.store"
                 },
                 {
                     "name": "Twitter",
                     "href": "https://twitter.com/prime_ng"
-                },
-                {
-                    "name": "Newsletter",
-                    "href": "https://www.primefaces.org/newsletter"
-                },
-                {
-                    "name": "PrimeGear",
-                    "href": "https://gear.primefaces.org"
                 }
             ]
         }

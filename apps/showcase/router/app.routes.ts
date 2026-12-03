@@ -20,9 +20,6 @@ export const routes: Routes = [
                 path: 'configuration',
                 loadChildren: () => import('@/pages/configuration/routes')
             },
-            { path: 'playground', loadChildren: () => import('@/pages/playground/routes') },
-            { path: 'roadmap', loadChildren: () => import('@/pages/roadmap/routes') },
-            { path: 'team', loadChildren: () => import('@/pages/team/routes') },
             {
                 path: 'theming',
                 loadChildren: () => import('@/pages/theming/routes')
@@ -68,7 +65,6 @@ export const routes: Routes = [
                 path: 'contextmenu',
                 loadChildren: () => import('@/pages/contextmenu/routes')
             },
-            { path: 'contribution', loadChildren: () => import('@/pages/contribution/routes') },
             {
                 path: 'dataview',
                 loadChildren: () => import('@/pages/dataview/routes')
